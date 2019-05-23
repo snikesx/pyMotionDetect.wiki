@@ -11,7 +11,7 @@ Python 2.7
 
 
 ### Запуск
-`python webcam.py`
+`python webcam.py`  
 `python webcam.py -d /dev/video0 -c webcam.config`
 
 вместо /dev/video0 можно использовать другие камеры или видео файлы
